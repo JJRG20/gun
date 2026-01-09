@@ -1,0 +1,21 @@
+package com.pow.gun.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.time.LocalDateTime;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class SkillResponse {
+    
+    private Integer idS;
+    private String name;
+    private Double points;
+    private Integer idW;
+    private String weaponName;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+    private LocalDateTime deletedAt;
+}
